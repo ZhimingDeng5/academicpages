@@ -117,7 +117,7 @@ B. Books and book chapters
 
 **Yin, S.**, Yu, C., & Peng, X. (upcoming). Promoting critical thinking in EAP writing classroom: A learning-oriented assessment approach. In T. Thai, & J. Pearson (Eds.), *The changing landscape of EAP assessment: Insights from diverse contexts.* Bloomsbury. 
 
-Zhou, Z., **Yin, S.** & Yuan.Y. (upcoming). From Difference to Dialogue: Practicing Reflexivity in Collaborative TESOL Research on Linguistic Racism. In S. Yip, & L. Pretorius (Eds.), *Reflexivity in Action: Ethics, Power, and Representation in the Politics of Knowledge Production.* Routledge. 
+Zhou, Z., **Yin, S.** & Yuan.Y. (2027). From Difference to Dialogue: Practicing Reflexivity in Collaborative TESOL Research on Linguistic Racism. In S. Yip, & L. Pretorius (Eds.), *Reflexivity in Action: Ethics, Power, and Representation in the Politics of Knowledge Production.*(https://doi.org/10.4324/9781003778035) Routledge. 
 
 Zhou, Z. & **Yin, S.** (upcoming). Navigating Pedagogical Contradictions: An Autoethnographic Case Study of Two Chinese Transnational Teacher Educators in Australian Universities. In C. Carvalho., M. Antoun., N. Ciabattie., Y. Ma, & S. Yip (Eds.), *Transnational Teacher Educators in Australia: Lived Experiences, Identities, and Transitions.* Routledge. 
 

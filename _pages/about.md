@@ -58,9 +58,9 @@ Year: 2024
 <span class="hanging-indent-title">• TOEFL/ITLA Student Travel Grant (USD 2,500)  </span>
 
 Year: 2023  
-<span class="hanging-indent-title">• University of Melbourne Graduate Research in Arts Travel Scheme (AUD 1,500)  </span>
-<span class="hanging-indent-title">• Research and Graduate Studies Grant (Languages and Linguistics) (AUD 2,000)  </span>
-<span class="hanging-indent-title">• [**British Council Assessment Research Awards**](https://www.britishcouncil.org/exam/english/aptis/research/grants-and-awards/awards) (GBP 2,500)  </span>
+<span class="hanging-indent-title">• University of Melbourne Graduate Research in Arts Travel Scheme (AUD 1,500)  </span>  
+<span class="hanging-indent-title">• Research and Graduate Studies Grant (Languages and Linguistics) (AUD 2,000)  </span>  
+<span class="hanging-indent-title">• [**British Council Assessment Research Awards**](https://www.britishcouncil.org/exam/english/aptis/research/grants-and-awards/awards) (GBP 2,500)  </span>  
 <span class="hanging-indent-title">• Graduate Researcher Prize Scholarship; Outstanding Student Award; First Prize, Shanghai Jiao Tong University Scholarship (CNY 5,000)  </span>
 
 Year: 2022  

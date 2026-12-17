@@ -42,6 +42,9 @@ New Oriental Educational and Teaching Group, Shanghai, China
   
 Awards & Grants
 ======
+Year: 2027
+<span class="hanging-indent-title">• Talk Matters: A practice guide to teaching academic talk with multilingual students in Fee-Free Uni Ready courses - Australian Centre for Student Equity and Success (ACSES) Practical Resource Grants (AUD 25,000) </span>
+
 Year: 2026
 <span class="hanging-indent-title">• Scholarship of Learning and Teaching Grants - Federation University Australia (AUD 1,000) </span>
 

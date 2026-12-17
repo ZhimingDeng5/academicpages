@@ -73,7 +73,7 @@ Research
 **Theme: Educational Measurement, Language Education, Critical Thinking, Teacher Education**    
 A. Peer-reviewed journal articles  
 
-**Yin, S.**, Fan, J., & Jin, Y. (2027). [Developing a rating scale for assessing critical thinking in EAP speaking.](https://doi.org/10.1016/j.esp.2026.11.009)  *English for Specific Purposes, 86*:322-342.  
+**Yin, S.**, Fan, J., & Jin, Y. (2027). [Developing a rating scale for assessing critical thinking in EAP speaking.](https://doi.org/10.1016/j.esp.2026.11.009)  *English for Specific Purposes, 86*: 322-342.  
 [SSCI, Q1 in Linguistics, JIF: 3.0] 
 
 Sun, Q., Yao, E. Z., Ibrahim, J., Tran, F., **Yin, S.**, Liu, L., Su, H., & Wang, T. (2027). [Developing critical thinking process, skills, and disposition in AI-scaffolded writing: A mixed-methods study.](https://doi.org/10.1016/j.tsc.2026.102418) *Thinking Skills and Creativity*

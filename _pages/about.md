@@ -49,8 +49,8 @@ Year: 2026
 <span class="hanging-indent-title">• Scholarship of Learning and Teaching Grants - Federation University Australia (AUD 1,000) </span>
 
 Year: 2025   
-<span class="hanging-indent-title">• [**The Asian Association for Language Assessment (AALA) Outstanding Dissertation Award**](https://www.aalawebsite.com/award-winners)  </span> 
-<span class="hanging-indent-title">• [**TOEFL Grant for Doctoral Research in Language Assessment**](https://www.ets.org/toefl/grants/recipients.html#accordion-2097530954-item-7588e141f2) (USD 6,000)  </span> 
+<span class="hanging-indent-title">• [**The Asian Association for Language Assessment (AALA) Outstanding Dissertation Award**](https://www.aalawebsite.com/award-winners)  </span>  
+<span class="hanging-indent-title">• [**TOEFL Grant for Doctoral Research in Language Assessment**](https://www.ets.org/toefl/grants/recipients.html#accordion-2097530954-item-7588e141f2) (USD 6,000)  </span>  
 <span class="hanging-indent-title">• TOEFL/ILTA Student Travel Grant (USD 2,000)  </span>
 
 Year: 2024  
